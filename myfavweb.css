@@ -1,0 +1,108 @@
+﻿body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+.header {
+    background-color: #000000;
+    ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+}
+
+.header-links a {
+    color: white;
+    padding: 5px 15px;
+    text-decoration: none;
+    border-radius: 15px;
+}
+
+    .header-links a:hover {
+        background-color: rgb(54, 49, 49);
+    }
+
+.header-links button {
+    background-color: gray;
+    padding: 5px 15px;
+    border-radius: 15px;
+}
+
+    .header-links button:hover {
+        background-color: black;
+    }
+
+.Landing-page {
+    background-color: #000000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+    color: white;
+    border-radius: 0 0 50px 50px;
+}
+
+.Landing-pagesearch input {
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    height: 30px;
+    padding: 0 10px;
+    color: white;
+}
+
+.Landing-pagesearch button {
+    position: absolute;
+    left: 200px;
+    background-color: gray;
+    padding: 5px 15px;
+    border-radius: 15px;
+    height: 30px;
+}
+
+    .Landing-pagesearch button:hover {
+        background-color: black;
+    }
+
+.Landing-Page-image img {
+    border-radius: 20px;
+    width: 450px;
+}
+
+.Landing-page-left {
+    width: 400px;
+}
+
+.Trending-Container {
+    padding: 25px 50px;
+}
+
+.Trending Header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Trending Button {
+    position: absolute;
+    left: 200px;
+    background-color: gray;
+    padding: 5px 15px;
+    border-radius: 15px;
+    height: 30px;
+}
+
+    .Trending Button:hover {
+        background-color: black;
+    }
+
+.Trending Header h1 {
+    margin-top: 0;
+}
+
+.Trending-Container span {
+    color: #4F111D;
+    text-transform: uppercase;
+    font-size: 14px;
+}
